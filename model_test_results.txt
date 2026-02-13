@@ -1,0 +1,37 @@
+
+--- Testing Model: models/gemini-1.5-flash ---
+❌ FAILED: models/gemini-1.5-flash
+{
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+
+--- Testing Model: models/gemini-1.5-flash-001 ---
+❌ FAILED: models/gemini-1.5-flash-001
+{
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash-001 is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+
+--- Testing Model: models/gemini-1.5-flash-8b ---
+❌ FAILED: models/gemini-1.5-flash-8b
+{
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash-8b is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+    "status": "NOT_FOUND"
+  }
+}
+
+
+--- Testing Model: models/gemini-flash-latest ---
+✅ SUCCESS: models/gemini-flash-latest is working!
+Response: Yes, I am working! How can I help you today?...

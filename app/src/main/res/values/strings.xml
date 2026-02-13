@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RepoCheck</string>
+    
+    <!-- Home Screen -->
+    <string name="home_title">RepoCheck</string>
+    <string name="home_subtitle">AI-Powered GitHub Repository Analyzer</string>
+    <string name="url_hint">https://github.com/owner/repo</string>
+    <string name="analyze_button">Analyze Repository</string>
+    <string name="example_text">Example: https://github.com/square/retrofit</string>
+    
+    <!-- Analyzing Screen -->
+    <string name="analyzing_title">Analyzing Repository</string>
+    <string name="please_wait">This may take a few moments...</string>
+    
+    <!-- Results Screen -->
+    <string name="results_title">Analysis Results</string>
+    <string name="repo_health_score">Repository Health Score</string>
+    <string name="documentation">Documentation</string>
+    <string name="structure">Structure</string>
+    <string name="code_quality">Code Quality</string>
+    <string name="best_practices">Best Practices</string>
+    <string name="ai_suggestions">AI Suggestions</string>
+    <string name="disclaimer">⚠️ This is AI-assisted static analysis, not a definitive verdict</string>
+    
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+</resources>
